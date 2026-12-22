@@ -1,6 +1,6 @@
 cask "pressling" do
-  version "27.0.0"
-  sha256 "91c7f8211cf9ccc04c523465eb5b4335ee35e58dc32e14da363434e5ea565d33"
+  version "27.0.1"
+  sha256 "bf029fed419ed8b4a778830ca344c479d0477e434ae21b7715f2b1a082cf49fc"
 
   url "https://downloads.convexa.com.br/pressling/Pressling-#{version}.dmg"
   name "Pressling"
